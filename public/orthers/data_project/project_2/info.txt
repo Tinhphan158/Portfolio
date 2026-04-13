@@ -1,0 +1,15 @@
+- title: CROWFUNDING WEBSITE INTEGRATED WEB3
+
+- description: A community crowdfunding website that allows users to post projects and receive support from backers. The platform integrates the creation and sale of perks in the form of NFTs, enabling users to own digital assets by supporting projects. Additionally, smart contracts are implemented to handle payments for perks using cryptocurrency
+
+- git: https://github.com/QuiChua333/crowfunding_w3_fe
+
+- time start: 06/10/2024
+
+- time finish: 25/01/2025
+
+- thumbnail: "/orthers/data_project/project_2/images/thumbnail.png"
+
+- usecase: "/orthers/data_project/project_2/images/usecase/usecase_0.png"
+
+- database: "/orthers/data_project/project_2/images/database.png"

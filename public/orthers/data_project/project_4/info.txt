@@ -1,0 +1,15 @@
+- title: Shopping Mall - E-commerce Blockchain website using ATOK token
+
+- description: This is an e-commerce website project built to help users use ATOK tokens to purchase the products and NFTs they want. There are 2 forms of payment transactions: using an ATOK account or connecting a wallet. The website supports connecting wallets such as: Metamask, Trust Wallet, Coin base, OKX, Safepal, Zerion, Keplr, Bitget, ... With popular features such as: Shopping cart, Shopping, Wallet payment, payment with Atok, Order history, Order tracking, Invoice, ...The project is built with Nextjs, Golang, Typescript, Tailwind CSS, Shadcn UI, Firebase.
+
+- Github: No public
+
+- time start: 19/02/2025
+
+- time finish: 20/05/2025
+
+- thumbnail: "/orthers/data_project/project_4/images/thumbnail.png"
+
+- usecase: "/orthers/data_project/project_4/images/usecase/not_public.png"
+
+- database: "/orthers/data_project/project_4/images/usecase/not_public.png"

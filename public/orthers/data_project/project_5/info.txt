@@ -1,0 +1,15 @@
+- title: CMS Shopping Mall - CMS for E-commerce Blockchain website using ATOK token
+
+- description: This is an admin page project for blockchain e-commerce website. Supports management of products, orders, advertising banners, Statistics. The project is built with Nextjs, Golang, Typescript, Tailwind CSS, Shadcn UI, Firebase.
+
+- git: No public
+
+- time start: 22/03/2025
+
+- time finish: 20/05/2025
+
+- thumbnail: "/orthers/data_project/project_5/images/thumbnail.png"
+
+- usecase: "/orthers/data_project/project_5/images/usecase/not_public.png"
+
+- database: "/orthers/data_project/project_5/images/usecase/not_public.png"

@@ -1,0 +1,15 @@
+- title: ShipMate (Lalamove clone app) - Shipping and delivery application to track orders online on Map API
+
+- description: ShipMate is a delivery app platform with 3 roles (Admin, Driver, Customer) inspired by popular delivery apps such as Lalamove, Ahamove. With basic features of delivery, tracking orders on map, placing orders, payment, vouchers, profile, register driver...Project built with React Native, Firebase, NestJS, Javascript, MongoDB, TailwindCSS, Cloudinary.
+
+- Github: https://github.com/21522683/lalamove_app
+
+- time start: 01/04/2024
+
+- time finish: 07/07/2024
+
+- thumbnail: "/orthers/data_project/project_6/images/thumbnail.png"
+
+- usecase: "/orthers/data_project/project_6/images/usecase/usecase_0.png", "/orthers/data_project/project_6/images/usecase/usecase_1.png", "/orthers/data_project/project_6/images/usecase/usecase_2.png"
+
+- database: "/orthers/data_project/project_6/images/database.png"

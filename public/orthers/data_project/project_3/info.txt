@@ -1,0 +1,15 @@
+- title: SeaPort - Website for managing import and export of goods integrated with RPA
+
+- description: The website is an online platform that helps support information management about import and export at seaports. There is RPA integration to automate management operations processes. Project built with ReactJs, ExpressJS, Javascript, MongoDB, TailwindCSS, Cloudinary, ...
+
+- github: https://github.com/21522683/DA2
+
+- time start: 14/04/2024
+
+- time finish: 02/06/2024
+
+- thumbnail: "/orthers/data_project/project_3/images/thumbnail.png"
+
+- usecase: "/orthers/data_project/project_3/images/usecase/usecase_0.png"
+
+- database: "/orthers/data_project/project_3/images/database.png"

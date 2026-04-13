@@ -1,0 +1,15 @@
+- title: ShipMate - Clothes Retailer Website
+
+- description: Team project Using technology: Javascript, Bootstrap, MERN Stack(MongoDB, ExpressJs, ReactJS, NodeJs),Cloudinary and managing source code with Git. This is a sales support website for a store. Helps people order and pay through MOMO. In addition, there is an Admin agent that has the function of managing sales products, customers, statistics and issuing vouchers.
+
+- git: https://github.com/quangnhanle/SE347.O12-Cong_Nghe_Web_Va_Ung_Dung
+
+- time start: 01/10/2023
+
+- time finish: 15/01/2024
+
+- thumbnail: "/orthers/data_project/project_1/images/thumbnail.png"
+
+- usecase: "/orthers/data_project/project_1/images/usecase/usecase_0.png", "/orthers/data_project/project_1/images/usecase/usecase_1.png"
+
+- database: "/orthers/data_project/project_1/images/database.png"
